@@ -1,0 +1,8 @@
+
+{
+  "name": "CasanareGo",
+  "description": "A ride-sharing application for the Casanare region, providing trip, package delivery, and local delivery services. It connects customers with drivers in a simple, efficient interface, inspired by modern ride-sharing apps.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
